@@ -1,45 +1,18 @@
 ## 👋 Hi there!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/q163i/)
-[![Telegram](https://img.shields.io/badge/Telegram-%232CA5E0.svg?logo=telegram&logoColor=white)](https://t.me/q163i)
 
-Experienced Senior of DevOps with 9 years of expertise in managing application lifecycle, cloud strategy, and migration processes. Demonstrates a strong track record in building and leading high-performing teams, establishing streamlined CI/CD processes, particularly within the GameDev industry. Skilled in designing scalable cloud services using Kubernetes and IaC, with a deep focus on implementing DevSecOps, FinOps, and GitOps strategies.
+Senior DevSecOps Engineer with 10+ years of experience delivering secure and scalable infrastructure in Web3, AI, and fintech domains. Specialized in CI/CD automation, Kubernetes, IAC, and multi-cloud environments (AWS/GCP/Azure). Proven success in reducing deployment times by 80% and optimizing cost/performance in production systems. Currently focused on secure infra-as-code, GPU-based AI workloads, and validator/node/rpc infrastructure for L1/L2 blockchains. Open to senior roles in high-impact engineering teams
 
 ## 🛠 Skills & Technologies
-### Infrastructure as Code (IaC)
-- **Languages:** Bash, Python, jinja2
-- **Tools:** Terraform, Terragrunt, OpenTofu, Ansible, Puppet
-
-### Containers & Orchestrators
-- **Technologies:** Docker, containerd, podman, Kubernetes (k8s+k3s), OpenShift, glasskube
-
-### Version Control & CI/CD
-- **Platforms:** GitLab, GitHub, Bitbucket + any Platforms
-- **CI/CD Tools:** TeamCity, Jenkins, Argo-CD, Github Actions, Helm + any Tools
-- **Registries:** DockerHub, Gitlab Registry, Nexus Registry + any private Registry
-
-### Databases
-- **Relational Databases:** Oracle 12c, MS SQL Server, MySQL, MariaDB (+Galera), PostgreSQL (+Patroni)
-- **NoSQL Databases:** MongoDB, noSQL
-
-### Cloud Platforms
-- **Public Cloud:** AWS, GCP, Azure, Yandex, OVH cloud, Vultr
-- **Private Cloud:** Any Private Cloud
-
-### Monitoring & Logging
-- **Tools:** Grafana, Zabbix, Prometheus, Graylog, kibana, fluent-bit, loki, uptime-kuma + any ELK, Alertmanager, Opsgenie
-
-### Networking
-- **Devices:** Cisco, F5, Mikrotik, D-link, Huawei, Ingress, Edge, Egress, Consul, Traefik 
-
-### Other
-- **Operating Systems:** Windows, Linux, macOS
-- **Messaging Systems:** Redis, Kafka, RabbitMQ, ZooKeeper
-- **Programming Languages:** Java, JS, GO + any other Languages :)
-- **Virtualization Platforms:** VMware ESXi, Hyper-V
-- **Project Management:** Jira, Notion
-- **Security:** Snyk, Trivy, Checkov
-- **Methodology:** The Twelve-Factor App
+Bash, Python, Java, JavaScript, Go,C#, .NET, Ruby, TypeScript, Rust, CloudEvents, IoT, N8N,
+Terraform, Terragrunt, OpenTofu, Ansible, Puppet, Chef, Packer, Docker, Podman, containerd,
+Kubernetes (k8s/k3s,k0s), OpenShift, GitLab, GitHub Actions, Bitbucket, TeamCity, Jenkins, Argo CD,
+AWS, GCP , Azure, OVH, Cloudflare, Grafana (+Loki), Zabbix, Prometheus, Kibana, Graylog, Fluent
+Bit, Uptime Kuma, Oracle, MS SQL Server, PostgreSQL (Patroni), MySQL, MongoDB, Metabase, Load
+Balancers (F5, HAProxy, NGINX), Ingress/Egress, VIP/NLB, Windows, macOS, VMware ESXi, NSX-T,
+Hyper-V , Redis, Kafka, RabbitMQ, Zookeeper, Jira, Notion,S3, Trivy, Snyk, OpenAI, Whisper
+AI,GitOps, DevSecOps, FinOps, Twelve-Factor App,B2B, B2C, SaaS, AI, Jira, Agile, Scrum
 
 ## 🎓 Certificates
 - **Microsoft:** SQL Server Performance Tuning and Optimization
