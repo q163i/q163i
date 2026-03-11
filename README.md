@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/q163i/)
 
-Senior DevSecOps Engineer with 10+ years of experience delivering secure and scalable infrastructure in Web3, AI, and fintech domains. Specialized in CI/CD automation, Kubernetes, IAC, and multi-cloud environments (AWS/GCP/Azure). Proven success in reducing deployment times by 80% and optimizing cost/performance in production systems. Currently focused on secure infra-as-code, GPU-based AI workloads, and validator/node/rpc infrastructure for L1/L2 blockchains. Open to senior roles in high-impact engineering teams
+Senior MLOps Engineer at Lila.ai with 11+ years of experience building secure and scalable infrastructure for AI, WEB3 and fintech platforms. Expert in Kubernetes, CI/CD automation, and Infrastructure as Code (Terraform) across multi-cloud environments (AWS, GCP, Azure). Focused on production ML platforms, GPU-accelerated workloads, and secure DevSecOps practices for high-availability systems.
 
 ## 🛠 Skills & Technologies
 Bash, Python, Java, JavaScript, Go,C#, .NET, Ruby, TypeScript, Rust, CloudEvents, IoT, N8N,
